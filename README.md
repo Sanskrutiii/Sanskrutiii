@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @Sanskrutiii
+- 👋 Hi, I’m Sanskruti
 - 💼 Data Engineer | Python, SQL, dbt | Building Data Pipelines & AI-Powered Analytics
 - 📍 Location: India
 - 📫 LinkedIn: www.linkedin.com/in/sanskruti-sonar
