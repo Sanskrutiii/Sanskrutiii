@@ -1,37 +1,27 @@
 # Hi, I'm Sanskruti 👋
 
-I'm a Data Engineer interested in building reliable data platforms, backend applications, and AI-powered analytics tools.
+Data Engineer with 3+ years of experience building enterprise data pipelines, analytics solutions and cloud-based platforms.
 
-I enjoy working with data, solving engineering problems, and turning business requirements into practical applications.
+Interested in data engineering, backend development and AI-powered applications.
 
-## What I Work With
+### 💼 Experience
+- Enterprise data engineering and platform modernization
+- Cloud data platforms and pipeline optimization
+- Python automation, orchestration and analytics
 
-- **Languages:** Python, SQL
-- **Data Engineering:** PostgreSQL, dbt, Apache Airflow
-- **Cloud & DevOps:** GCP, BigQuery, Docker, Terraform
-- **Backend & APIs:** FastAPI, REST APIs
-- **AI & Analytics:** Gemini API, LLM-powered Text-to-SQL, Streamlit, Plotly
-- **Tools:** Git, GitHub, pytest
+### 🛠️ Tech Stack
+**Languages:** Python, SQL  
+**Data:** Snowflake, BigQuery, PostgreSQL, dbt, Airflow, Airbyte, Iceberg  
+**Cloud & DevOps:** GCP, Docker, Kubernetes, Terraform, GitHub Actions  
+**Enterprise:** SAP S/4HANA, SAP BW 
+**Backend & AI:** FastAPI, Gemini API, LLMs, Text-to-SQL  
+**Analytics:** Sigma, Domo, Looker Studio, Streamlit, Plotly
 
-## Featured Projects
+### 🚀 Featured Project
+**[Data Platform & AI Lab](https://github.com/Sanskrutiii/data-platform-ai-lab)**
 
-### 1. Data Platform & AI Lab
+- **DataPulse:** End-to-end data engineering pipeline.
+- **InsightIQ:** Gemini-powered natural-language BI assistant.
 
-An end-to-end project combining data engineering with AI-powered business intelligence.
-
-- **DataPulse:** Batch ingestion, incremental processing, PostgreSQL, dbt transformations, data quality testing and CI.
-- **InsightIQ:** Natural-language analytics using Gemini, SQL validation, FastAPI, PostgreSQL and interactive visualizations.
-
-[Explore the project →](https://github.com/Sanskrutiii/data-platform-ai-lab)
-
-## Currently Exploring
-
-- Advanced data engineering and pipeline design
-- LLM applications and AI-assisted analytics
-- Backend development and application architecture
-- Cloud infrastructure and DevOps
-
-## Connect
-
-🚀 GitHub: [@Sanskrutiii](https://github.com/Sanskrutiii)
-📫 LinkedIn: www.linkedin.com/in/sanskruti-sonar
+### 🌱 Currently Exploring
+AI applications, scalable data architecture and backend engineering.
